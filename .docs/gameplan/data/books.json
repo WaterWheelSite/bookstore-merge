@@ -1,0 +1,314 @@
+{
+  "schema": "storybook-schema/1",
+  "version": 1,
+  "tray_capacity": 12,
+  "tier_max": 3,
+  "star_rule": {"three": "folds <= par_folds", "two": "folds <= par_folds + 2", "one": "folds > par_folds + 2"},
+  "chapters": [
+    {"id": "CH-01", "index": 1, "title": "The First Door", "books": ["BOOK-01", "BOOK-02"], "question": "Why do characters leave their books?"},
+    {"id": "CH-02", "index": 2, "title": "The Unremembered", "books": ["BOOK-03", "BOOK-04"], "question": "What is the shop becoming at night?"},
+    {"id": "CH-03", "index": 3, "title": "The Borrowed Voices", "books": ["BOOK-05", "BOOK-06"], "question": "Who is closing the stories?"},
+    {"id": "CH-04", "index": 4, "title": "The Blank Page", "books": ["BOOK-07", "BOOK-08"], "question": "Whose story is the blank book?"}
+  ],
+  "books": [
+    {
+      "id": "BOOK-01",
+      "level_id": "LVL-01-01",
+      "chapter": "CH-01",
+      "world": "WLD-01",
+      "world_name": "The Tidewright's Map",
+      "title": "The Tidewright's Map",
+      "tier": "Tutorial",
+      "type": "tutorial",
+      "index_in_chapter": 1,
+      "par_folds": 6,
+      "target_seconds": 720,
+      "target_first_try": 0.9,
+      "world_mood": "A fogbound pirate cove where the wind has forgotten how to blow.",
+      "restored_effect": "Fog lifts, the sails fill, and the lighthouse beam turns gold across the bay.",
+      "threads": [
+        {"key": "TIDE", "name": "Tide", "glyph": "wave"},
+        {"key": "CREW", "name": "Crew", "glyph": "knot"},
+        {"key": "WIND", "name": "Wind", "glyph": "swirl"}
+      ],
+      "pages": [
+        {"id": "PAGE-01-A", "thread": "TIDE", "tier": 2, "name": "The True Map", "gate": "WEAVE-01-A"},
+        {"id": "PAGE-01-B", "thread": "CREW", "tier": 2, "name": "The Ready Crew", "gate": "WEAVE-01-B"},
+        {"id": "PAGE-01-C", "thread": "WIND", "tier": 2, "name": "The Turning Wind", "gate": "WEAVE-01-C"},
+        {"id": "PAGE-01-D", "thread": "TIDE", "tier": 3, "name": "The Sail at Dawn", "gate": "WEAVE-01-C"}
+      ],
+      "queue": [
+        ["TIDE", 1], ["TIDE", 1], ["CREW", 1], ["TIDE", 1], ["WIND", 1], ["TIDE", 1],
+        ["TIDE", 1], ["CREW", 1], ["TIDE", 1], ["WIND", 1]
+      ],
+      "weave_gates": [
+        {"id": "WEAVE-01-A", "act": 1, "x_fraction": 0.24, "solution": ["PAGE-01-A"], "clue": "The chart is blank until someone draws the true north.", "restoration": "A chalk map inks itself across the captain's table; the first rope bridge appears."},
+        {"id": "WEAVE-01-B", "act": 2, "x_fraction": 0.52, "solution": ["PAGE-01-B"], "clue": "A ship needs hands that answer when called.", "restoration": "Lanterns wake along the deck; the silent crew regain their voices."},
+        {"id": "WEAVE-01-C", "act": 3, "x_fraction": 0.82, "solution": ["PAGE-01-C", "PAGE-01-D"], "clue": "First the wind turns. Then the sail can carry the dawn.", "restoration": "The sails billow, the fog parts and Captain Wren's ship glides into sunrise."}
+      ]
+    },
+    {
+      "id": "BOOK-02",
+      "level_id": "LVL-01-02",
+      "chapter": "CH-01",
+      "world": "WLD-02",
+      "world_name": "The Clockwork Sparrow",
+      "title": "The Clockwork Sparrow",
+      "tier": "Easy",
+      "type": "standard",
+      "index_in_chapter": 2,
+      "par_folds": 6,
+      "target_seconds": 840,
+      "target_first_try": 0.88,
+      "world_mood": "A rain-slicked clocktower city where every clock has stopped at half past midnight.",
+      "restored_effect": "Rain turns to gold mist, the tower hands turn, and the sparrow sings the hour.",
+      "threads": [
+        {"key": "GEAR", "name": "Gear", "glyph": "cog"},
+        {"key": "NOTE", "name": "Note", "glyph": "quaver"},
+        {"key": "BELL", "name": "Bell", "glyph": "bell"},
+        {"key": "CLOUD", "name": "Cloud", "glyph": "cloud"}
+      ],
+      "pages": [
+        {"id": "PAGE-02-A", "thread": "GEAR", "tier": 2, "name": "The Winding Key", "gate": "WEAVE-02-A"},
+        {"id": "PAGE-02-B", "thread": "NOTE", "tier": 2, "name": "The Sparrow's Note", "gate": "WEAVE-02-B"},
+        {"id": "PAGE-02-C", "thread": "BELL", "tier": 2, "name": "The Midnight Chime", "gate": "WEAVE-02-C"},
+        {"id": "PAGE-02-D", "thread": "GEAR", "tier": 3, "name": "The Turning Hour", "gate": "WEAVE-02-C"}
+      ],
+      "queue": [
+        ["GEAR", 1], ["GEAR", 1], ["NOTE", 1], ["GEAR", 1], ["BELL", 1], ["GEAR", 1],
+        ["GEAR", 1], ["CLOUD", 1], ["NOTE", 1], ["GEAR", 1], ["BELL", 1], ["CLOUD", 1]
+      ],
+      "weave_gates": [
+        {"id": "WEAVE-02-A", "act": 1, "x_fraction": 0.24, "solution": ["PAGE-02-A"], "clue": "The tower has a keyhole shaped like a small gear.", "restoration": "Rooftop lanterns flicker on and the first staircase unfolds."},
+        {"id": "WEAVE-02-B", "act": 2, "x_fraction": 0.52, "solution": ["PAGE-02-B"], "clue": "Tock taps a rhythm, waiting for the note that answers.", "restoration": "The clockwork sparrow lifts its head; a single bright note hangs in the rain."},
+        {"id": "WEAVE-02-C", "act": 3, "x_fraction": 0.82, "solution": ["PAGE-02-C", "PAGE-02-D"], "clue": "The chime calls the hour; the hour turns the whole tower.", "restoration": "The bell rings, gears turn across the city and the dawn arrives at last."}
+      ]
+    },
+    {
+      "id": "BOOK-03",
+      "level_id": "LVL-02-01",
+      "chapter": "CH-02",
+      "world": "WLD-03",
+      "world_name": "The Kingdom That Forgot Dreaming",
+      "title": "The Kingdom That Forgot Dreaming",
+      "tier": "Medium",
+      "type": "standard",
+      "index_in_chapter": 1,
+      "par_folds": 6,
+      "target_seconds": 900,
+      "target_first_try": 0.78,
+      "world_mood": "A storybook kingdom at dusk where every lantern has gone dark and nobody remembers their dreams.",
+      "restored_effect": "Paper stars unfold, castle windows glow and tiny dream-creatures drift over the sleeping town.",
+      "threads": [
+        {"key": "LANTERN", "name": "Lantern", "glyph": "lantern"},
+        {"key": "CROWN", "name": "Crown", "glyph": "crown"},
+        {"key": "DREAM", "name": "Dream", "glyph": "star"},
+        {"key": "DAWN", "name": "Dawn", "glyph": "sun"},
+        {"key": "SHADOW", "name": "Shadow", "glyph": "crescent"}
+      ],
+      "pages": [
+        {"id": "PAGE-03-A", "thread": "LANTERN", "tier": 2, "name": "The Sleeping Lantern", "gate": "WEAVE-03-A"},
+        {"id": "PAGE-03-B", "thread": "CROWN", "tier": 2, "name": "The Dreamer's Crown", "gate": "WEAVE-03-B"},
+        {"id": "PAGE-03-C", "thread": "DREAM", "tier": 3, "name": "The First Dream", "gate": "WEAVE-03-C"},
+        {"id": "PAGE-03-D", "thread": "DAWN", "tier": 2, "name": "The Morning Bell", "gate": "WEAVE-03-C"}
+      ],
+      "queue": [
+        ["LANTERN", 1], ["LANTERN", 1], ["CROWN", 1], ["DREAM", 1], ["DREAM", 1], ["DAWN", 1],
+        ["SHADOW", 1], ["DREAM", 1], ["DREAM", 1], ["CROWN", 1], ["DAWN", 1], ["SHADOW", 1], ["SHADOW", 1]
+      ],
+      "weave_gates": [
+        {"id": "WEAVE-03-A", "act": 1, "x_fraction": 0.24, "solution": ["PAGE-03-A"], "clue": "Lumi holds an unlit lantern and looks toward the dark castle road.", "restoration": "The lantern catches a small moon; the road to the castle appears."},
+        {"id": "WEAVE-03-B", "act": 2, "x_fraction": 0.52, "solution": ["PAGE-03-B"], "clue": "The empty throne waits for the one who dares to dream first.", "restoration": "The crown settles on the sleeping shepherd's head; castle windows warm."},
+        {"id": "WEAVE-03-C", "act": 3, "x_fraction": 0.82, "solution": ["PAGE-03-C", "PAGE-03-D"], "clue": "A dream comes first; morning answers it with a bell.", "restoration": "Paper stars rise, a dream unfurls across the sky and the morning bell rings."}
+      ]
+    },
+    {
+      "id": "BOOK-04",
+      "level_id": "LVL-02-02",
+      "chapter": "CH-02",
+      "world": "WLD-04",
+      "world_name": "The Orchard of Echoes",
+      "title": "The Orchard of Echoes",
+      "tier": "Relax",
+      "type": "relief",
+      "index_in_chapter": 2,
+      "par_folds": 6,
+      "target_seconds": 840,
+      "target_first_try": 0.85,
+      "world_mood": "An autumn orchard where half-heard voices hang in the branches like lanterns.",
+      "restored_effect": "Warm leaves drift upward, echoes gather into a lullaby and the trees bloom with paper blossoms.",
+      "threads": [
+        {"key": "SEED", "name": "Seed", "glyph": "seed"},
+        {"key": "ECHO", "name": "Echo", "glyph": "ripple"},
+        {"key": "SONG", "name": "Song", "glyph": "quaver"},
+        {"key": "WIND", "name": "Wind", "glyph": "swirl"}
+      ],
+      "pages": [
+        {"id": "PAGE-04-A", "thread": "SEED", "tier": 2, "name": "The First Seed", "gate": "WEAVE-04-A"},
+        {"id": "PAGE-04-B", "thread": "ECHO", "tier": 2, "name": "The Echoing Grove", "gate": "WEAVE-04-B"},
+        {"id": "PAGE-04-C", "thread": "SONG", "tier": 2, "name": "The Lullaby", "gate": "WEAVE-04-C"},
+        {"id": "PAGE-04-D", "thread": "SEED", "tier": 3, "name": "The New Orchard", "gate": "WEAVE-04-C"}
+      ],
+      "queue": [
+        ["SEED", 1], ["SEED", 1], ["ECHO", 1], ["SEED", 1], ["SONG", 1], ["SEED", 1],
+        ["ECHO", 1], ["SEED", 1], ["WIND", 1], ["SEED", 1], ["SONG", 1], ["WIND", 1]
+      ],
+      "weave_gates": [
+        {"id": "WEAVE-04-A", "act": 1, "x_fraction": 0.24, "solution": ["PAGE-04-A"], "clue": "Orin presses an empty patch of soil where the first tree must stand.", "restoration": "A paper sapling unfolds; a path of roots carries Noah forward."},
+        {"id": "WEAVE-04-B", "act": 2, "x_fraction": 0.52, "solution": ["PAGE-04-B"], "clue": "The trees are waiting for an echo to answer their own.", "restoration": "Hanging echoes ring like bells and the orchard colours deepen."},
+        {"id": "WEAVE-04-C", "act": 3, "x_fraction": 0.82, "solution": ["PAGE-04-C", "PAGE-04-D"], "clue": "Sing the lullaby first; then the whole orchard can grow.", "restoration": "The lullaby gathers every echo; a new orchard blooms across the hillside."}
+      ]
+    },
+    {
+      "id": "BOOK-05",
+      "level_id": "LVL-03-01",
+      "chapter": "CH-03",
+      "world": "WLD-05",
+      "world_name": "The City Under Glass",
+      "title": "The City Under Glass",
+      "tier": "Hard",
+      "type": "standard",
+      "index_in_chapter": 1,
+      "par_folds": 8,
+      "target_seconds": 1020,
+      "target_first_try": 0.68,
+      "world_mood": "A futuristic city frozen inside a glass snow-globe, its people paused mid-step.",
+      "restored_effect": "Frost melts from the domes, mag-rail lights wake and the frozen crowd begins to move.",
+      "threads": [
+        {"key": "SIGNAL", "name": "Signal", "glyph": "signal"},
+        {"key": "GLASS", "name": "Glass", "glyph": "diamond"},
+        {"key": "SNOW", "name": "Snow", "glyph": "snowflake"},
+        {"key": "STATIC", "name": "Static", "glyph": "zigzag"}
+      ],
+      "pages": [
+        {"id": "PAGE-05-A", "thread": "SIGNAL", "tier": 3, "name": "The Signal", "gate": "WEAVE-05-A"},
+        {"id": "PAGE-05-B", "thread": "GLASS", "tier": 2, "name": "The Glass Key", "gate": "WEAVE-05-B"},
+        {"id": "PAGE-05-C", "thread": "SNOW", "tier": 2, "name": "The Thaw", "gate": "WEAVE-05-C"},
+        {"id": "PAGE-05-D", "thread": "GLASS", "tier": 3, "name": "The Promise", "gate": "WEAVE-05-C"}
+      ],
+      "queue": [
+        ["SIGNAL", 1], ["SIGNAL", 1], ["GLASS", 1], ["GLASS", 1], ["SIGNAL", 1], ["SIGNAL", 1],
+        ["SNOW", 1], ["STATIC", 1], ["GLASS", 1], ["GLASS", 1], ["SNOW", 1], ["STATIC", 1],
+        ["GLASS", 1], ["GLASS", 1], ["STATIC", 1]
+      ],
+      "weave_gates": [
+        {"id": "WEAVE-05-A", "act": 1, "x_fraction": 0.24, "solution": ["PAGE-05-A"], "clue": "Vale points to a silent tower with one dark antenna.", "restoration": "The antenna blinks awake; a frozen walkway hums into motion."},
+        {"id": "WEAVE-05-B", "act": 2, "x_fraction": 0.52, "solution": ["PAGE-05-B"], "clue": "A glass lock waits for a key cut from glass, not steel.", "restoration": "The dome door opens and warm light spills over the frozen street."},
+        {"id": "WEAVE-05-C", "act": 3, "x_fraction": 0.82, "solution": ["PAGE-05-C", "PAGE-05-D"], "clue": "Thaw the frost first; then the kept promise can move the city.", "restoration": "Frost runs off the glass, the city exhales and a thousand tiny lights move at once."}
+      ]
+    },
+    {
+      "id": "BOOK-06",
+      "level_id": "LVL-03-02",
+      "chapter": "CH-03",
+      "world": "WLD-06",
+      "world_name": "The Night Market of Lost Names",
+      "title": "The Night Market of Lost Names",
+      "tier": "Medium",
+      "type": "relief",
+      "index_in_chapter": 2,
+      "par_folds": 6,
+      "target_seconds": 900,
+      "target_first_try": 0.8,
+      "world_mood": "A lantern-lit bazaar where every stall trades in names and no one can read their own tag.",
+      "restored_effect": "Paper lanterns bloom, name tags glow in gold and the night market remembers who it belongs to.",
+      "threads": [
+        {"key": "LANTERN", "name": "Lantern", "glyph": "lantern"},
+        {"key": "NAME", "name": "Name", "glyph": "tag"},
+        {"key": "BARGAIN", "name": "Bargain", "glyph": "scales"},
+        {"key": "MASK", "name": "Mask", "glyph": "mask"}
+      ],
+      "pages": [
+        {"id": "PAGE-06-A", "thread": "LANTERN", "tier": 2, "name": "The Lantern", "gate": "WEAVE-06-A"},
+        {"id": "PAGE-06-B", "thread": "NAME", "tier": 2, "name": "The True Name", "gate": "WEAVE-06-B"},
+        {"id": "PAGE-06-C", "thread": "BARGAIN", "tier": 2, "name": "The Kind Bargain", "gate": "WEAVE-06-C"},
+        {"id": "PAGE-06-D", "thread": "LANTERN", "tier": 3, "name": "The Way Home", "gate": "WEAVE-06-C"}
+      ],
+      "queue": [
+        ["LANTERN", 1], ["LANTERN", 1], ["NAME", 1], ["LANTERN", 1], ["BARGAIN", 1], ["MASK", 1],
+        ["LANTERN", 1], ["LANTERN", 1], ["NAME", 1], ["BARGAIN", 1], ["MASK", 1], ["LANTERN", 1]
+      ],
+      "weave_gates": [
+        {"id": "WEAVE-06-A", "act": 1, "x_fraction": 0.24, "solution": ["PAGE-06-A"], "clue": "Nima's stall is dark; one unlit lantern hangs above it.", "restoration": "The stall lantern glows and a ribbon of lanterns lights the market lane."},
+        {"id": "WEAVE-06-B", "act": 2, "x_fraction": 0.52, "solution": ["PAGE-06-B"], "clue": "The blank name tag belongs to the mender who gave hers away.", "restoration": "Nima's tag fills with gold ink; nearby stalls remember their keepers."},
+        {"id": "WEAVE-06-C", "act": 3, "x_fraction": 0.82, "solution": ["PAGE-06-C", "PAGE-06-D"], "clue": "Make a kind bargain first; then the lanterns can lead everyone home.", "restoration": "Every lantern blooms into gold and the night market becomes a path home."}
+      ]
+    },
+    {
+      "id": "BOOK-07",
+      "level_id": "LVL-04-01",
+      "chapter": "CH-04",
+      "world": "WLD-07",
+      "world_name": "The Margin",
+      "title": "The Margin",
+      "tier": "Hard",
+      "type": "standard",
+      "index_in_chapter": 1,
+      "par_folds": 8,
+      "target_seconds": 1080,
+      "target_first_try": 0.62,
+      "world_mood": "A patchwork refuge at the edge of the page where rescued characters build a home from margin notes.",
+      "restored_effect": "Patchwork rooms assemble into a warm shelter, doors to every rescued world open and the Stray becomes its keeper.",
+      "threads": [
+        {"key": "DOOR", "name": "Door", "glyph": "door"},
+        {"key": "KEEPER", "name": "Keeper", "glyph": "key"},
+        {"key": "REFUGE", "name": "Refuge", "glyph": "hearth"},
+        {"key": "INK", "name": "Ink", "glyph": "drop"}
+      ],
+      "pages": [
+        {"id": "PAGE-07-A", "thread": "DOOR", "tier": 3, "name": "The Door", "gate": "WEAVE-07-A"},
+        {"id": "PAGE-07-B", "thread": "KEEPER", "tier": 2, "name": "The Keeper's Key", "gate": "WEAVE-07-B"},
+        {"id": "PAGE-07-C", "thread": "REFUGE", "tier": 2, "name": "The Hearth", "gate": "WEAVE-07-C"},
+        {"id": "PAGE-07-D", "thread": "REFUGE", "tier": 3, "name": "The Refuge", "gate": "WEAVE-07-C"}
+      ],
+      "queue": [
+        ["DOOR", 1], ["DOOR", 1], ["REFUGE", 1], ["KEEPER", 1], ["DOOR", 1], ["INK", 1],
+        ["REFUGE", 1], ["REFUGE", 1], ["REFUGE", 1], ["INK", 1], ["KEEPER", 1], ["DOOR", 1],
+        ["INK", 1], ["REFUGE", 1], ["REFUGE", 1], ["INK", 1]
+      ],
+      "weave_gates": [
+        {"id": "WEAVE-07-A", "act": 1, "x_fraction": 0.24, "solution": ["PAGE-07-A"], "clue": "The Stray waits beside a doorframe drawn in six different inks.", "restoration": "The patchwork door swings open onto a corridor of rescued worlds."},
+        {"id": "WEAVE-07-B", "act": 2, "x_fraction": 0.52, "solution": ["PAGE-07-B"], "clue": "A refuge needs someone willing to keep its key.", "restoration": "A small key settles into the Stray's palm; lamps light along the corridor."},
+        {"id": "WEAVE-07-C", "act": 3, "x_fraction": 0.82, "solution": ["PAGE-07-C", "PAGE-07-D"], "clue": "Light the hearth first; only then does the whole refuge feel like home.", "restoration": "The hearth catches, patchwork rooms fold into a home and every rescued door glows."}
+      ]
+    },
+    {
+      "id": "BOOK-08",
+      "level_id": "LVL-04-02",
+      "chapter": "CH-04",
+      "world": "WLD-08",
+      "world_name": "The Book of Noah",
+      "title": "The Book of Noah",
+      "tier": "Expert",
+      "type": "finale",
+      "index_in_chapter": 2,
+      "par_folds": 10,
+      "target_seconds": 1200,
+      "target_first_try": 0.58,
+      "world_mood": "Inside the blank book: a dawn-lit expanse of fresh pages where Noah's own story is waiting to begin.",
+      "restored_effect": "Noah's handwriting fills the sky, the blank book becomes a living doorway and the shop opens into the Library of Unwritten Worlds.",
+      "threads": [
+        {"key": "FIRST", "name": "First", "glyph": "pen"},
+        {"key": "CHOICE", "name": "Choice", "glyph": "fork"},
+        {"key": "NEXT", "name": "Next", "glyph": "arrow"},
+        {"key": "BLANK", "name": "Blank", "glyph": "square"}
+      ],
+      "pages": [
+        {"id": "PAGE-08-A", "thread": "FIRST", "tier": 3, "name": "The First Line", "gate": "WEAVE-08-A"},
+        {"id": "PAGE-08-B", "thread": "CHOICE", "tier": 3, "name": "The Choice", "gate": "WEAVE-08-B"},
+        {"id": "PAGE-08-C", "thread": "NEXT", "tier": 2, "name": "The Next Page", "gate": "WEAVE-08-C"},
+        {"id": "PAGE-08-D", "thread": "NEXT", "tier": 3, "name": "The Ending That Begins", "gate": "WEAVE-08-C"}
+      ],
+      "queue": [
+        ["FIRST", 1], ["FIRST", 1], ["FIRST", 1], ["FIRST", 1], ["NEXT", 1], ["NEXT", 1],
+        ["CHOICE", 1], ["CHOICE", 1], ["BLANK", 1], ["NEXT", 1], ["NEXT", 1], ["CHOICE", 1],
+        ["CHOICE", 1], ["NEXT", 1], ["NEXT", 1], ["BLANK", 1], ["BLANK", 1], ["BLANK", 1]
+      ],
+      "weave_gates": [
+        {"id": "WEAVE-08-A", "act": 1, "x_fraction": 0.24, "solution": ["PAGE-08-A"], "clue": "Every story begins with one honest line, not a perfect one.", "restoration": "A single line of ink crosses the sky; the first horizon appears."},
+        {"id": "WEAVE-08-B", "act": 2, "x_fraction": 0.52, "solution": ["PAGE-08-B"], "clue": "Mr. Quill waits at a fork; Noah must choose which page to turn.", "restoration": "The fork becomes a road; Quill lowers his red pen and follows at a distance."},
+        {"id": "WEAVE-08-C", "act": 3, "x_fraction": 0.82, "solution": ["PAGE-08-C", "PAGE-08-D"], "clue": "Turn the next page first; the ending begins only after that turn.", "restoration": "The blank page fills with Noah's handwriting; the book becomes a doorway of dawn light."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Open Questions Register
+
+Open questions do not block design completion; each has a safe default recorded as an `ASM` or `DEC` and an owner who must resolve it before the stated milestone.
+
+| OQ ID | Question | Why it blocks | Options | Owner | Needed by | Status |
+|---|---|---|---|---|---|---|
+| `OQ-001` | Confirm Standard preset, premium one-time purchase and no ads/IAP/telemetry. | Locks scope, store disclosures and module set. | Confirm defaults; switch to free/ad-supported; switch to Prototype or Full. | Product owner | Design sign-off | Open |
+| `OQ-002` | Confirm Android + iOS + Windows/Steam as launch platforms. | Drives policy rows, build pipeline, QA device matrix and store copy. | Three-platform plan; mobile only; add web or console. | Product owner | Vertical-slice start | Open |
+| `OQ-003` | Confirm primary age band 8-12 versus 6-9 or 10-14. | Affects reading level, puzzle complexity, store rating copy and playtest recruitment. | 8-12 primary; 6-9 with read-aloud; 10-14 with harder Expert books. | Product owner / narrative designer | Prototype recruitment | Open |
+| `OQ-004` | Recruit five target players with guardian consent and at least two low-skill or accessibility testers. | Gate 4 cannot pass without real playtest evidence. | School/community playtest; family-and-friends panel; external playtest vendor. | Producer / QA lead | Prototype test | Open |
+| `OQ-005` | Pin exact Unity 6 LTS patch and package versions (URP, Input System, Localization, Addressables, Test Framework). | Exact APIs, build steps and performance vary by patch. | Latest verified 6000.0 LTS patch; newer LTS if validated. | Technical lead | Project bootstrap | Open |
+| `OQ-006` | Verify current Google Play, Apple and Steam policy limits at submission. | Store limits and rating questionnaires change over time. | Re-check every `POL` row and update package if needed. | Release manager | Beta submission | Open |
+| `OQ-007` | Complete trademark and name clearance for "Bookstore Merge" and "The Library of Unwritten Worlds". | Name conflicts can require renaming before store assets are finalized. | Clear; rename subtitle; rename main title. | Legal reviewer | Store asset lock | Open |
+| `OQ-008` | Decide art and audio sourcing: internal, commissioned or AI-assisted with human review. | Cost, licence, disclosure and schedule depend on sourcing. | Internal team; commission; AI-assisted with recorded provenance and review. | Producer / art director | Vertical-slice end | Open |
+| `OQ-009` | Confirm no voice-over at launch; dialogue uses text plus non-verbal character sounds. | Voice-over changes budget, localization, asset count and credits. | Text + non-verbal sounds; English voice-over; full localized voice-over. | Product owner / audio designer | Vertical-slice end | Open |
+| `OQ-010` | Choose post-launch localization languages after English. | Fonts, store metadata and localization QA depend on the list. | Spanish + French + German; add Portuguese and Italian; stay English-only. | Product owner | Launch minus 4 months | Open |
+| `OQ-011` | Confirm launch price tier and regional strategy. | Store page, disclosures and revenue planning depend on price. | USD 7.99-equivalent; USD 5.99; USD 9.99. | Product owner | Store page creation | Open |
+| `OQ-012` | Verify mobile back gesture, notch/safe-area and low-memory behaviour on physical devices. | Emulators do not prove platform lifecycle or safe areas. | Device lab; borrowed test devices; cloud device farm. | QA lead | Beta | Open |
+| `OQ-013` | Verify save atomicity on low-storage and forced-kill mobile scenarios. | Save corruption is a P0 risk on mobile. | Device fault injection; platform storage tests; backup recovery drill. | Technical lead / QA lead | Beta | Open |
+| `OQ-014` | Verify Windows gamepad navigation and Steam overlay/focus behaviour. | Gamepad parity is claimed but not yet tested. | Xbox-compatible gamepad test; Steam Deck check; keyboard-only fallback. | QA lead | Beta | Open |
+| `OQ-015` | Decide whether a paid expansion (two new books) is funded after launch. | Not required for launch; affects long-term roadmap and asset plan. | No expansion; B9-B10 expansion after evidence; free epilogue patch. | Product owner | Launch plus 60 days | Open |
