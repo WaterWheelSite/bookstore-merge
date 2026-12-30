@@ -4,7 +4,7 @@
 
 - **Game:** Bookstore Merge — The Library of Unwritten Worlds (slug `bookstore-merge`)
 - **Output root:** `C:\Work\Game-dev\bookstore-merge\.docs\gameplan\`
-- **Repository target:** `https://github.com/WaterWheelSite/bookstore-merge` (to be created by the handoff step). `waterwheel` is a separate public organization with no membership for the authenticated account; `WaterWheelSite` is the accessible portfolio organization that hosts all game repositories (`DEC-022`).
+- **Repository:** `https://github.com/WaterWheelSite/bookstore-merge` (public; created 2026-12-30). `waterwheel` is a separate public organization with no membership for the authenticated account; `WaterWheelSite` is the accessible portfolio organization that hosts all game repositories (`DEC-022`).
 - **Preset:** **Standard** (`ASM-001`; user asked for the complete design and implementation plan in one go)
 - **Mode:** one-go — Gates 1, 2, 3 (Batches A-D), 5, mandatory asset engine and Gate 4/6 assessments delivered in one run without waiting for `continue`.
 - **Date:** 2026-12-30 · **Status:** design package complete at design level; Gate 4 `HOLD — awaiting prototype test results`; Gate 6 `HOLD — verification pending`.
@@ -449,7 +449,7 @@ Every requirement row resolves to tests and entities; every one of the 100 tests
 
 ## 20. Handoff and next actions
 
-**Design and implementation plan status:** complete at design level. **Output path:** `C:\Work\Game-dev\bookstore-merge\.docs\gameplan\`. **Repository:** create/push `WaterWheelSite/bookstore-merge` per `DEC-022`.
+**Design and implementation plan status:** complete at design level. **Output path:** `C:\Work\Game-dev\bookstore-merge\.docs\gameplan\`. **Repository:** published at `https://github.com/WaterWheelSite/bookstore-merge` (public, `main`; `DEC-022`).
 
 | Priority | Next action | Owner | Depends on |
 |---|---|---|---|

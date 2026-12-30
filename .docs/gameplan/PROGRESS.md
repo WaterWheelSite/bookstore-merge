@@ -1,7 +1,7 @@
 # PROGRESS — Bookstore Merge: The Library of Unwritten Worlds
 
 - **Output root (absolute):** `C:\Work\Game-dev\bookstore-merge\.docs\gameplan\`
-- **Repository target:** `WaterWheelSite/bookstore-merge` (`DEC-022`; `waterwheel` is a separate public org with no membership for this account)
+- **Repository:** `https://github.com/WaterWheelSite/bookstore-merge` (public, created 2026-12-30; `DEC-022`; `waterwheel` is a separate public org with no membership for this account)
 - **Preset:** Standard (`ASM-001`)
 - **Mode:** one-go — Checkpoints 1, 2 and 3 delivered in one turn without `continue` waits
 - **Last updated:** 2026-12-30
@@ -55,4 +55,4 @@
 
 ## Handoff status
 
-**Checkpoint 3 complete (design and implementing plan).** Folder tree is listed in `README.md`; `GAME-DESIGN.md` is the master document; no further `continue` is needed unless the user asks for changes. The package is ready to publish to the portfolio repository after the tool run completes.
+**Checkpoint 3 complete (design and implementing plan).** Folder tree is listed in `README.md`; `GAME-DESIGN.md` is the master document; the package is published at `https://github.com/WaterWheelSite/bookstore-merge`. No further `continue` is needed unless the user asks for changes.
